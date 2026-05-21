@@ -1,16 +1,65 @@
-## Hi there 👋
+<h1 align="center">Hi there, I'm Rafa 👋</h1>
+<p align="center">Software Engineer · MSc Cybersecurity student</p>
 
-<!--
-**RafitolMG/RafitolMG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💼 Software Engineer at **NEX FAN España**, working across full-stack web and mobile.
+- 🎓 BSc in Computer Engineering – Software Engineering (**Universidad de Sevilla**, 2020–2025).
+- 🔐 Pursuing an MSc in **Cybersecurity** at **UNIR** (Nov 2025 – Jul 2026).
+- 🚀 Building products like **LegalNeuron** (Legal-AI SaaS), an AR mall-navigation app, and a custom multi-integration platform (Identity Provider, POS, loyalty, influencer portal).
+- 🌱 Currently going deeper into **application security**, **cloud security on AWS**, and **offensive security tooling**.
+
+---
+
+## Tech stack
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+
+**Frameworks**
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat&logo=ionic&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+
+**Cloud & tooling**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+---
+
+## GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RafitolMG&show_icons=true&hide_border=true&count_private=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafitolMG&layout=compact&hide_border=true" height="170"/>
+</p>
+
+
+---
+
+## Featured projects
+
+- 🔐 **HomeAuth** *(private)* — MFA authentication layer for home-exposed servers. Built with **Spring Boot**, **Spring Security**, **JWT** and **PostgreSQL**, containerized via Docker Compose.
+- 🎙️ **[TFG-TranscripcionAudio](https://github.com/RafitolMG/TFG-TranscripcionAudio)** — Automatic meeting transcription app, my BSc final project at Universidad de Sevilla.
+- 🚆 **[RenfeEnjoyer-Backend](https://github.com/RafitolMG/RenfeEnjoyer-Backend)** — Selenium-based bot that picks Renfe train tickets automatically.
+- 📺 **[ytDownloader](https://github.com/RafitolMG/ytDownloader)** — Python application for downloading content from YouTube.
+
+---
+
+## Reach out
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-molina-garc%C3%ADa-084246271/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rmolinag2002@gmail.com)
