@@ -27,9 +27,11 @@
 **Frameworks**
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat&logo=ionic&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
 **Cloud & tooling**
 
@@ -43,19 +45,19 @@
 ## GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RafitolMG&show_icons=true&hide_border=true&count_private=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafitolMG&layout=compact&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=RafitolMG&show_icons=true&hide_border=true&cache_seconds=86400" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafitolMG&layout=compact&hide_border=true&cache_seconds=86400" height="170"/>
 </p>
-
 
 ---
 
 ## Featured projects
 
-- 🔐 **HomeAuth** *(private)* — MFA authentication layer for home-exposed servers. Built with **Spring Boot**, **Spring Security**, **JWT** and **PostgreSQL**, containerized via Docker Compose.
+- 🔐 **HomeAuth** *(private)* — Centralized MFA authentication platform with a TOTP code rotating every 5 minutes that gates new registrations; external apps delegate auth via a token-validation endpoint. **Spring Boot 3.5**, **Java 21**, **Spring Security**, **JWT**, **PostgreSQL**, Docker Compose.
+- 🌐 **LandingPage** — Personal site at [rafitolmg.dev](https://rafitolmg.dev) built with **Astro 5** and **Tailwind 4**, with a TypeScript status service that monitors my self-hosted apps (HomeAuth, ytDownloader, Coolify, Crafty).
+- 📺 **[ytDownloader](https://github.com/RafitolMG/ytDownloader)** — Full-stack YouTube downloader: backend + frontend, fully containerized with Docker.
 - 🎙️ **[TFG-TranscripcionAudio](https://github.com/RafitolMG/TFG-TranscripcionAudio)** — Automatic meeting transcription app, my BSc final project at Universidad de Sevilla.
 - 🚆 **[RenfeEnjoyer-Backend](https://github.com/RafitolMG/RenfeEnjoyer-Backend)** — Selenium-based bot that picks Renfe train tickets automatically.
-- 📺 **[ytDownloader](https://github.com/RafitolMG/ytDownloader)** — Python application for downloading content from YouTube.
 
 ---
 
