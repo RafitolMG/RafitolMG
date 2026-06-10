@@ -1,6 +1,10 @@
 <h1 align="center">Hi there, I'm Rafa 👋</h1>
 <p align="center">Software Engineer · MSc Cybersecurity student</p>
 
+<p align="center">
+  <a href="https://rafitolmg.dev"><img src="https://img.shields.io/badge/Portfolio-rafitolmg.dev-7C3AED?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio"/></a>
+</p>
+
 ---
 
 ## About me
@@ -9,6 +13,7 @@
 - 🎓 BSc in Computer Engineering – Software Engineering (**Universidad de Sevilla**, 2020–2025).
 - 🔐 Pursuing an MSc in **Cybersecurity** at **UNIR** (Nov 2025 – Jul 2026).
 - 🚀 Building products like **LegalNeuron** (Legal-AI SaaS), an AR mall-navigation app, and a custom multi-integration platform (Identity Provider, POS, loyalty, influencer portal).
+- 🖥️ I run my own **self-hosted homelab** (Coolify-orchestrated), where my apps live behind a custom MFA layer with live status monitoring at [rafitolmg.dev](https://rafitolmg.dev).
 - 🌱 Currently going deeper into **application security**, **cloud security on AWS**, and **offensive security tooling**.
 
 ---
@@ -28,7 +33,9 @@
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat&logo=ionic&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
@@ -54,14 +61,15 @@
 ## Featured projects
 
 - 🔐 **HomeAuth** *(private)* — Centralized MFA authentication platform with a TOTP code rotating every 5 minutes that gates new registrations; external apps delegate auth via a token-validation endpoint. **Spring Boot 3.5**, **Java 21**, **Spring Security**, **JWT**, **PostgreSQL**, Docker Compose.
-- 🌐 **LandingPage** — Personal site at [rafitolmg.dev](https://rafitolmg.dev) built with **Astro 5** and **Tailwind 4**, with a TypeScript status service that monitors my self-hosted apps (HomeAuth, ytDownloader, Coolify, Crafty).
-- 📺 **[ytDownloader](https://github.com/RafitolMG/ytDownloader)** — Full-stack YouTube downloader: backend + frontend, fully containerized with Docker.
+- 🌐 **LandingPage** — Personal site at [rafitolmg.dev](https://rafitolmg.dev) built with **Astro 5** and **Tailwind 4**, with a TypeScript status service that live-monitors my self-hosted apps (HomeAuth, ytDownloader, Coolify, Crafty).
+- 📺 **[ytDownloader](https://github.com/RafitolMG/ytDownloader)** — YouTube downloader with a vaporwave UI. **FastAPI + yt-dlp** backend, **React/Vite** SPA, FFmpeg processing, auth delegated to HomeAuth. Fully containerized.
 - 🎙️ **[TFG-TranscripcionAudio](https://github.com/RafitolMG/TFG-TranscripcionAudio)** — Automatic meeting transcription app, my BSc final project at Universidad de Sevilla.
-- 🚆 **[RenfeEnjoyer-Backend](https://github.com/RafitolMG/RenfeEnjoyer-Backend)** — Selenium-based bot that picks Renfe train tickets automatically.
+- 🚆 **[RenfeEnjoyer-Backend](https://github.com/RafitolMG/RenfeEnjoyer-Backend)** — Selenium-based bot that auto-picks Renfe train tickets when they become available.
 
 ---
 
 ## Reach out
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=flat&logo=astro&logoColor=white)](https://rafitolmg.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-molina-garc%C3%ADa-084246271/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rmolinag2002@gmail.com)
