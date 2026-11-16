@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm Rafa 👋</h1>
-<p align="center">Software Engineer · MSc Cybersecurity student</p>
+<p align="center">Software Engineer · MSc Cybersecurity</p>
 
 <p align="center">
   <a href="https://rafitolmg.dev"><img src="https://img.shields.io/badge/Portfolio-rafitolmg.dev-7C3AED?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio"/></a>
@@ -9,12 +9,12 @@
 
 ## About me
 
-- 💼 Software Engineer at **NEX FAN España**, working across full-stack web and mobile.
+- 💼 Software Engineer at **Nordyx Systems**, previously at **NEX FAN España**.
 - 🎓 BSc in Computer Engineering – Software Engineering (**Universidad de Sevilla**, 2020–2025).
-- 🔐 Pursuing an MSc in **Cybersecurity** at **UNIR** (Nov 2025 – Jul 2026).
-- 🚀 Building products like **LegalNeuron** (Legal-AI SaaS), an AR mall-navigation app, and a custom multi-integration platform (Identity Provider, POS, loyalty, influencer portal).
+- 🔐 MSc in **Cybersecurity** at **UNIR**, thesis defense pending: a dynamic analysis sandbox for IoT malware.
+- 🚀 Products I've worked on: **LegalNeuron** (Legal-AI SaaS), an AR mall-navigation app and a multi-integration platform (Identity Provider, POS, loyalty, influencer portal).
 - 🖥️ I run my own **self-hosted homelab** (Coolify-orchestrated), where my apps live behind a custom MFA layer with live status monitoring at [rafitolmg.dev](https://rafitolmg.dev).
-- 🌱 Currently going deeper into **application security**, **cloud security on AWS**, and **offensive security tooling**.
+- 🌱 Currently going deeper into **application security**, **malware analysis**, **cloud security on AWS** and **offensive security tooling**.
 
 ---
 
@@ -39,6 +39,7 @@
 ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat&logo=ionic&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
 
 **Cloud & tooling**
 
@@ -60,11 +61,13 @@
 
 ## Featured projects
 
-- 🔐 **HomeAuth** *(private)* — Centralized MFA authentication platform with a TOTP code rotating every 5 minutes that gates new registrations; external apps delegate auth via a token-validation endpoint. **Spring Boot 3.5**, **Java 21**, **Spring Security**, **JWT**, **PostgreSQL**, Docker Compose.
-- 🌐 **LandingPage** — Personal site at [rafitolmg.dev](https://rafitolmg.dev) built with **Astro 5** and **Tailwind 4**, with a TypeScript status service that live-monitors my self-hosted apps (HomeAuth, ytDownloader, Coolify, Crafty).
-- 📺 **[ytDownloader](https://github.com/RafitolMG/ytDownloader)** — YouTube downloader with a vaporwave UI. **FastAPI + yt-dlp** backend, **React/Vite** SPA, FFmpeg processing, auth delegated to HomeAuth. Fully containerized.
+- 🦠 **[iot-sandbox](https://github.com/RafitolMG/iot-sandbox)** — Dynamic analysis sandbox for IoT malware, my MSc thesis. Detonates ELF samples in **QEMU** (ARM, MIPS, MIPSEL, x86_64) on an isolated network and extracts syscalls, traffic and IoCs. **FastAPI**, **Celery**, **Vue 3**, Docker Compose.
+- 🔐 **HomeAuth** *(private)* — Centralized MFA authentication platform with a TOTP code rotating every 5 minutes that gates new registrations; each app gets its own API key and validates sessions through a token-validation endpoint. **Spring Boot 3.5**, **Java 21**, **Spring Security**, **JWT**, **PostgreSQL**.
+- 📺 **[ytDownloader](https://github.com/RafitolMG/ytDownloader)** — Self-hosted music library on top of yt-dlp: albums, daily mixes, offline playlists and an Android app (**Capacitor**). **FastAPI** backend, **React/Vite** SPA, auth delegated to HomeAuth.
+- 🚆 **[Renfe Enjoyer](https://github.com/RafitolMG/RenfeEnjoyer-Backend/tree/ubuntu-dev)** — Watches your Renfe season-ticket train and books a seat as soon as one frees up. **Selenium** bot, **FastAPI** + **Vue** UI, shipped as a Windows .exe unlocked by a self-hosted activation server with Ed25519-signed licences. [renfe.rafitolmg.dev](https://renfe.rafitolmg.dev)
+- 🎮 **[PKS-TUI](https://github.com/RafitolMG/PKS-TUI)** — Terminal client for Pokémon Showdown with a full battle board for singles and doubles. **TypeScript** + **Ink**.
+- 🌐 **LandingPage** — [rafitolmg.dev](https://rafitolmg.dev), built with **Astro 5** and **Tailwind 4**, with a status service that live-monitors the apps on the server.
 - 🎙️ **[TFG-TranscripcionAudio](https://github.com/RafitolMG/TFG-TranscripcionAudio)** — Automatic meeting transcription app, my BSc final project at Universidad de Sevilla.
-- 🚆 **[RenfeEnjoyer-Backend](https://github.com/RafitolMG/RenfeEnjoyer-Backend)** — Selenium-based bot that auto-picks Renfe train tickets when they become available.
 
 ---
 
